@@ -289,6 +289,7 @@ start_date,start,end,desc,description,event_type_id,resource_id,resource_area_id
 12/16/2026 12:00:00 AM,12/16/2026 6:50:00 PM,12/16/2026 7:50:00 PM,In-House Practice (10U/8,,8,1,0,False,,#6e8bf7
 12/16/2026 12:00:00 AM,12/16/2026 7:50:00 PM,12/16/2026 8:00:00 PM,Takedown - 10U/8U Legacy,,b,1,0,False,,#d1c9c9
 12/16/2026 12:00:00 AM,12/16/2026 8:00:00 PM,12/16/2026 9:00:00 PM,Jr. Aeros (16U/18U),,8,1,0,False,,#6e8bf7
+12/16/2026 12:00:00 AM,12/16/2026 8:00:00 PM,12/16/2026 9:30:00 PM,Party room - Team Cypres,,13,3,0,True,,#fb42d3
 12/16/2026 12:00:00 AM,12/16/2026 9:00:00 PM,12/16/2026 9:10:00 PM,Takedown - Jr. Aeros - 1,,b,1,0,False,,#d1c9c9
 12/16/2026 12:00:00 AM,12/16/2026 9:10:00 PM,12/16/2026 10:10:00 PM,ISHL Practice,,8,1,0,False,,#6e8bf7
 12/16/2026 12:00:00 AM,12/16/2026 10:10:00 PM,12/16/2026 10:20:00 PM,Takedown - ISHL Practice,,b,1,0,False,,#d1c9c9
