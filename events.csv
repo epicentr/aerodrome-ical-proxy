@@ -1,23 +1,4 @@
 start_date,start,end,desc,description,event_type_id,resource_id,resource_area_id,isDupeStartTime,best_description,et_color
-12/12/2026 12:00:00 AM,12/12/2026 7:50:00 AM,12/12/2026 8:10:00 AM,Featured Skaters Only Pr,,10,1,0,False,,#0ae8ea
-12/12/2026 12:00:00 AM,12/12/2026 8:10:00 AM,12/12/2026 8:30:00 AM,Featured Skaters Only Pr,,10,1,0,False,,#0ae8ea
-12/12/2026 12:00:00 AM,12/12/2026 8:30:00 AM,12/12/2026 8:50:00 AM,Featured Skaters Only Pr,,10,1,0,False,,#0ae8ea
-12/12/2026 12:00:00 AM,12/12/2026 8:50:00 AM,12/12/2026 9:10:00 AM,Featured Skaters Only Pr,,10,1,0,False,,#0ae8ea
-12/12/2026 12:00:00 AM,12/12/2026 9:10:00 AM,12/12/2026 9:30:00 AM,Featured Skaters Only Pr,,10,1,0,False,,#0ae8ea
-12/12/2026 12:00:00 AM,12/12/2026 9:30:00 AM,12/12/2026 10:30:00 AM,Setup (Doors open at 9:4,,b,1,0,False,,#d1c9c9
-12/12/2026 12:00:00 AM,12/12/2026 10:30:00 AM,12/12/2026 1:30:00 PM,Nutcracker on Ice 2026,,b,1,0,False,,#d1c9c9
-12/12/2026 12:00:00 AM,12/12/2026 3:40:00 PM,12/12/2026 4:40:00 PM,In-House Game,,8,1,0,False,,#6e8bf7
-12/12/2026 12:00:00 AM,12/12/2026 4:40:00 PM,12/12/2026 4:50:00 PM,Takedown - In-House Game,,b,1,0,False,,#d1c9c9
-12/12/2026 12:00:00 AM,12/12/2026 4:50:00 PM,12/12/2026 5:50:00 PM,In-House Game,,8,1,0,False,,#6e8bf7
-12/12/2026 12:00:00 AM,12/12/2026 5:50:00 PM,12/12/2026 6:00:00 PM,Takedown - In-House Game,,b,1,0,False,,#d1c9c9
-12/12/2026 12:00:00 AM,12/12/2026 6:00:00 PM,12/12/2026 7:00:00 PM,In-House Game,,8,1,0,False,,#6e8bf7
-12/12/2026 12:00:00 AM,12/12/2026 7:00:00 PM,12/12/2026 7:10:00 PM,Takedown - In-House Game,,b,1,0,False,,#d1c9c9
-12/12/2026 12:00:00 AM,12/12/2026 7:10:00 PM,12/12/2026 8:10:00 PM,In-House Game,,8,1,0,False,,#6e8bf7
-12/12/2026 12:00:00 AM,12/12/2026 8:10:00 PM,12/12/2026 8:20:00 PM,Takedown - In-House Game,,b,1,0,False,,#d1c9c9
-12/12/2026 12:00:00 AM,12/12/2026 8:20:00 PM,12/12/2026 9:30:00 PM,Drop-in Goalie,,7,1,2,False,,#59f005
-12/12/2026 12:00:00 AM,12/12/2026 8:20:00 PM,12/12/2026 9:30:00 PM,Drop-In Player,,7,1,1,True,,#59f005
-12/12/2026 12:00:00 AM,12/12/2026 9:30:00 PM,12/12/2026 9:40:00 PM,Takedown - Drop-in Goali,,b,1,2,False,,#d1c9c9
-12/12/2026 12:00:00 AM,12/12/2026 9:30:00 PM,12/12/2026 9:40:00 PM,Takedown - Drop-In Playe,,b,1,1,True,,#d1c9c9
 12/13/2026 12:00:00 AM,12/13/2026 6:50:00 AM,12/13/2026 8:20:00 AM,Houston Storm Game,,8,1,0,False,,#6e8bf7
 12/13/2026 12:00:00 AM,12/13/2026 8:00:00 AM,12/13/2026 10:30:00 AM,Party room - HTX Storm,,13,3,0,False,,#fb42d3
 12/13/2026 12:00:00 AM,12/13/2026 8:20:00 AM,12/13/2026 8:30:00 AM,Takedown - Houston Storm,,b,1,0,False,,#d1c9c9
@@ -290,3 +271,8 @@ start_date,start,end,desc,description,event_type_id,resource_id,resource_area_id
 12/26/2026 12:00:00 AM,12/26/2026 10:50:00 AM,12/26/2026 12:50:00 PM,Private Ice - Hockey,,8,1,0,False,,#6e8bf7
 12/26/2026 12:00:00 AM,12/26/2026 12:50:00 PM,12/26/2026 1:00:00 PM,Takedown - Private Ice -,,b,1,0,False,,#d1c9c9
 12/26/2026 12:00:00 AM,12/26/2026 1:00:00 PM,12/26/2026 10:00:00 PM,Public Skating (ice cut ,,11,1,0,False,,#f0f509
+12/27/2026 12:00:00 AM,12/27/2026 9:35:00 AM,12/27/2026 10:35:00 AM,For Sale,,999,1,0,False,$450.00 per hour - Click for info,#8c8888
+12/27/2026 12:00:00 AM,12/27/2026 10:50:00 AM,12/27/2026 12:50:00 PM,Private Ice - Hockey,,8,1,0,False,,#6e8bf7
+12/27/2026 12:00:00 AM,12/27/2026 12:50:00 PM,12/27/2026 1:00:00 PM,Takedown - Private Ice -,,b,1,0,False,,#d1c9c9
+12/27/2026 12:00:00 AM,12/27/2026 1:00:00 PM,12/27/2026 10:00:00 PM,Public Skating (ice cut ,,11,1,0,False,,#f0f509
+12/27/2026 12:00:00 AM,12/27/2026 1:30:00 PM,12/27/2026 2:30:00 PM,Room rental - Tiffanie G,,13,3,0,False,,#fb42d3
