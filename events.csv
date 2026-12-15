@@ -1,30 +1,4 @@
 start_date,start,end,desc,description,event_type_id,resource_id,resource_area_id,isDupeStartTime,best_description,et_color
-12/13/2026 12:00:00 AM,12/13/2026 6:50:00 AM,12/13/2026 8:20:00 AM,Houston Storm Game,,8,1,0,False,,#6e8bf7
-12/13/2026 12:00:00 AM,12/13/2026 8:00:00 AM,12/13/2026 10:30:00 AM,Party room - HTX Storm,,13,3,0,False,,#fb42d3
-12/13/2026 12:00:00 AM,12/13/2026 8:20:00 AM,12/13/2026 8:30:00 AM,Takedown - Houston Storm,,b,1,0,False,,#d1c9c9
-12/13/2026 12:00:00 AM,12/13/2026 10:05:00 AM,12/13/2026 11:05:00 AM,For Sale,,999,1,0,False,$450.00 per hour - Click for info,#8c8888
-12/13/2026 12:00:00 AM,12/13/2026 11:20:00 AM,12/13/2026 12:50:00 PM,Houston Storm Game,,8,1,0,False,,#6e8bf7
-12/13/2026 12:00:00 AM,12/13/2026 12:00:00 PM,12/13/2026 1:00:00 PM,Room rental - Rachel Mas,,13,3,0,False,,#fb42d3
-12/13/2026 12:00:00 AM,12/13/2026 12:50:00 PM,12/13/2026 1:00:00 PM,Takedown - Houston Storm,,b,1,0,False,,#d1c9c9
-12/13/2026 12:00:00 AM,12/13/2026 1:00:00 PM,12/13/2026 3:30:00 PM,Public Skating (ice cut ,,11,1,0,False,,#f0f509
-12/13/2026 12:00:00 AM,12/13/2026 2:00:00 PM,12/13/2026 4:00:00 PM,Room rental - Serhii Hon,,13,3,0,False,,#fb42d3
-12/13/2026 12:00:00 AM,12/13/2026 3:35:00 PM,12/13/2026 4:05:00 PM,Learn to Skate Hockey 1 ,,c,1,4,False,,#04ba00
-12/13/2026 12:00:00 AM,12/13/2026 3:35:00 PM,12/13/2026 4:05:00 PM,Learn to Skate Hockey 2 ,,c,1,5,True,,#04ba00
-12/13/2026 12:00:00 AM,12/13/2026 3:35:00 PM,12/13/2026 4:05:00 PM,Learn to Skate Hockey 3 ,,c,1,6,True,,#04ba00
-12/13/2026 12:00:00 AM,12/13/2026 3:35:00 PM,12/13/2026 4:05:00 PM,Snowplow Sam 1 Hockey Su,,c,1,1,True,,#04ba00
-12/13/2026 12:00:00 AM,12/13/2026 3:35:00 PM,12/13/2026 4:05:00 PM,Snowplow Sam 2  Hockey 3,,c,1,2,True,,#04ba00
-12/13/2026 12:00:00 AM,12/13/2026 3:35:00 PM,12/13/2026 4:05:00 PM,Snowplow Sam 3 Hockey 3:,,c,1,3,True,,#04ba00
-12/13/2026 12:00:00 AM,12/13/2026 4:20:00 PM,12/13/2026 5:10:00 PM,Class: ADULT Learn to Pl,,c,1,1,False,,#04ba00
-12/13/2026 12:00:00 AM,12/13/2026 4:20:00 PM,12/13/2026 5:10:00 PM,Class: YOUTH Learn to Pl,,c,1,2,True,,#04ba00
-12/13/2026 12:00:00 AM,12/13/2026 5:10:00 PM,12/13/2026 5:20:00 PM,Takedown - ADULT Learn t,,b,1,1,False,,#d1c9c9
-12/13/2026 12:00:00 AM,12/13/2026 5:10:00 PM,12/13/2026 5:20:00 PM,Takedown - YOUTH Learn t,,b,1,2,True,,#d1c9c9
-12/13/2026 12:00:00 AM,12/13/2026 5:15:00 PM,12/13/2026 8:15:00 PM,Party room - Team Cypres,,13,3,0,False,,#fb42d3
-12/13/2026 12:00:00 AM,12/13/2026 5:20:00 PM,12/13/2026 6:20:00 PM,In-House Game,,8,1,0,False,,#6e8bf7
-12/13/2026 12:00:00 AM,12/13/2026 6:20:00 PM,12/13/2026 6:30:00 PM,Takedown - In-House Game,,b,1,0,False,,#d1c9c9
-12/13/2026 12:00:00 AM,12/13/2026 6:30:00 PM,12/13/2026 7:50:00 PM,Game,,g,1,0,False,,#6e8bf7
-12/13/2026 12:00:00 AM,12/13/2026 8:00:00 PM,12/13/2026 9:30:00 PM,ISHL Game,,8,1,0,False,,#6e8bf7
-12/13/2026 12:00:00 AM,12/13/2026 9:30:00 PM,12/13/2026 9:40:00 PM,Takedown - ISHL Game,,b,1,0,False,,#d1c9c9
-12/13/2026 12:00:00 AM,12/13/2026 9:45:00 PM,12/13/2026 10:45:00 PM,For Sale,,999,1,0,False,$450.00 per hour - Click for info,#8c8888
 12/14/2026 12:00:00 AM,12/14/2026 5:00:00 AM,12/14/2026 5:30:00 AM,Freestyle,,10,1,0,False,,#0ae8ea
 12/14/2026 12:00:00 AM,12/14/2026 5:30:00 AM,12/14/2026 6:00:00 AM,Freestyle,,10,1,0,False,,#0ae8ea
 12/14/2026 12:00:00 AM,12/14/2026 6:00:00 AM,12/14/2026 6:30:00 AM,Freestyle,,10,1,0,False,,#0ae8ea
@@ -47,7 +21,9 @@ start_date,start,end,desc,description,event_type_id,resource_id,resource_area_id
 12/14/2026 12:00:00 AM,12/14/2026 3:30:00 PM,12/14/2026 4:00:00 PM,Freestyle,,10,1,0,False,,#0ae8ea
 12/14/2026 12:00:00 AM,12/14/2026 4:00:00 PM,12/14/2026 4:30:00 PM,Freestyle,,10,1,0,False,,#0ae8ea
 12/14/2026 12:00:00 AM,12/14/2026 4:30:00 PM,12/14/2026 5:00:00 PM,Freestyle,,10,1,0,False,,#0ae8ea
+12/14/2026 12:00:00 AM,12/14/2026 5:00:00 PM,12/14/2026 6:30:00 PM,Junior Blades Practice S,,12,1,0,False,,#e8be55
 12/14/2026 12:00:00 AM,12/14/2026 6:00:00 PM,12/14/2026 6:45:00 PM,Party room - Off Ice Cla,,13,3,0,False,,#fb42d3
+12/14/2026 12:00:00 AM,12/14/2026 6:30:00 PM,12/14/2026 6:40:00 PM,ICE CUT,,b,1,0,False,,#d1c9c9
 12/14/2026 12:00:00 AM,12/14/2026 6:50:00 PM,12/14/2026 7:50:00 PM,In-House Practice (12U-2,,8,1,0,False,,#6e8bf7
 12/14/2026 12:00:00 AM,12/14/2026 7:00:00 PM,12/14/2026 9:30:00 PM,Party room - 12U hockey ,,13,3,0,False,,#fb42d3
 12/14/2026 12:00:00 AM,12/14/2026 7:50:00 PM,12/14/2026 8:00:00 PM,Takedown - 12U In-House ,,b,1,0,False,,#d1c9c9
@@ -276,3 +252,19 @@ start_date,start,end,desc,description,event_type_id,resource_id,resource_area_id
 12/27/2026 12:00:00 AM,12/27/2026 12:50:00 PM,12/27/2026 1:00:00 PM,Takedown - Private Ice -,,b,1,0,False,,#d1c9c9
 12/27/2026 12:00:00 AM,12/27/2026 1:00:00 PM,12/27/2026 10:00:00 PM,Public Skating (ice cut ,,11,1,0,False,,#f0f509
 12/27/2026 12:00:00 AM,12/27/2026 1:30:00 PM,12/27/2026 2:30:00 PM,Room rental - Tiffanie G,,13,3,0,False,,#fb42d3
+12/27/2026 12:00:00 AM,12/27/2026 10:15:00 PM,12/27/2026 11:15:00 PM,For Sale,,999,1,0,False,$450.00 per hour - Click for info,#8c8888
+12/28/2026 12:00:00 AM,12/28/2026 5:00:00 AM,12/28/2026 5:30:00 AM,Freestyle,,10,1,0,False,,#0ae8ea
+12/28/2026 12:00:00 AM,12/28/2026 5:30:00 AM,12/28/2026 6:00:00 AM,Freestyle,,10,1,0,False,,#0ae8ea
+12/28/2026 12:00:00 AM,12/28/2026 6:00:00 AM,12/28/2026 6:30:00 AM,Freestyle,,10,1,0,False,,#0ae8ea
+12/28/2026 12:00:00 AM,12/28/2026 6:30:00 AM,12/28/2026 7:00:00 AM,Freestyle,,10,1,0,False,,#0ae8ea
+12/28/2026 12:00:00 AM,12/28/2026 7:00:00 AM,12/28/2026 7:15:00 AM,ICE CUT,,b,1,0,False,,#d1c9c9
+12/28/2026 12:00:00 AM,12/28/2026 7:15:00 AM,12/28/2026 7:45:00 AM,Freestyle,,10,1,0,False,,#0ae8ea
+12/28/2026 12:00:00 AM,12/28/2026 7:45:00 AM,12/28/2026 8:15:00 AM,Freestyle,,10,1,0,False,,#0ae8ea
+12/28/2026 12:00:00 AM,12/28/2026 8:15:00 AM,12/28/2026 8:45:00 AM,Freestyle,,10,1,0,False,,#0ae8ea
+12/28/2026 12:00:00 AM,12/28/2026 8:45:00 AM,12/28/2026 9:15:00 AM,Freestyle,,10,1,0,False,,#0ae8ea
+12/28/2026 12:00:00 AM,12/28/2026 9:15:00 AM,12/28/2026 9:30:00 AM,ICE CUT,,b,1,0,False,,#d1c9c9
+12/28/2026 12:00:00 AM,12/28/2026 9:30:00 AM,12/28/2026 10:00:00 AM,Freestyle,,10,1,0,False,,#0ae8ea
+12/28/2026 12:00:00 AM,12/28/2026 10:00:00 AM,12/28/2026 10:30:00 AM,Freestyle,,10,1,0,False,,#0ae8ea
+12/28/2026 12:00:00 AM,12/28/2026 10:30:00 AM,12/28/2026 11:00:00 AM,Freestyle,,10,1,0,False,,#0ae8ea
+12/28/2026 12:00:00 AM,12/28/2026 11:00:00 AM,12/28/2026 11:30:00 AM,Freestyle,,10,1,0,False,,#0ae8ea
+12/28/2026 12:00:00 AM,12/28/2026 1:00:00 PM,12/28/2026 10:00:00 PM,Public Skating (ice cut ,,11,1,0,False,,#f0f509
