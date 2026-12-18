@@ -18,6 +18,7 @@ start_date,start,end,desc,description,event_type_id,resource_id,resource_area_id
 12/18/2026 12:00:00 AM,12/18/2026 10:10:00 PM,12/18/2026 11:40:00 PM,Game,,g,1,1,False,Player Adult Novice League Fall 2 2026 vs Goalie Adult Novice League Fall 2 2026,#6e8bf7
 12/18/2026 12:00:00 AM,12/18/2026 11:40:00 PM,12/18/2026 11:50:00 PM,Takedown - Player Adult ,,b,1,1,False,,#d1c9c9
 12/18/2026 12:00:00 AM,12/18/2026 11:55:00 PM,12/19/2026 12:55:00 AM,For Sale,,999,1,0,False,$450.00 per hour - Click for info,#8c8888
+12/19/2026 12:00:00 AM,12/19/2026 7:15:00 AM,12/19/2026 7:45:00 AM,Freestyle,,10,1,0,False,,#0ae8ea
 12/19/2026 12:00:00 AM,12/19/2026 7:45:00 AM,12/19/2026 8:15:00 AM,Freestyle,,10,1,0,False,,#0ae8ea
 12/19/2026 12:00:00 AM,12/19/2026 8:15:00 AM,12/19/2026 8:45:00 AM,Freestyle,,10,1,0,False,,#0ae8ea
 12/19/2026 12:00:00 AM,12/19/2026 8:45:00 AM,12/19/2026 9:15:00 AM,Freestyle,,10,1,0,False,,#0ae8ea
@@ -121,6 +122,8 @@ start_date,start,end,desc,description,event_type_id,resource_id,resource_area_id
 12/27/2026 12:00:00 AM,12/27/2026 12:50:00 PM,12/27/2026 1:00:00 PM,Takedown - Private Ice -,,b,1,0,False,,#d1c9c9
 12/27/2026 12:00:00 AM,12/27/2026 1:00:00 PM,12/27/2026 10:00:00 PM,Public Skating (ice cut ,,11,1,0,False,,#f0f509
 12/27/2026 12:00:00 AM,12/27/2026 1:30:00 PM,12/27/2026 2:30:00 PM,Room rental - Tiffanie G,,13,3,0,False,,#fb42d3
+12/27/2026 12:00:00 AM,12/27/2026 3:30:00 PM,12/27/2026 5:30:00 PM,Room rental - Kerri Reye,,13,3,0,False,,#fb42d3
+12/27/2026 12:00:00 AM,12/27/2026 6:30:00 PM,12/27/2026 7:30:00 PM,Room rental - Laura Atta,,13,3,0,False,,#fb42d3
 12/27/2026 12:00:00 AM,12/27/2026 10:15:00 PM,12/27/2026 11:15:00 PM,For Sale,,999,1,0,False,$450.00 per hour - Click for info,#8c8888
 12/28/2026 12:00:00 AM,12/28/2026 5:00:00 AM,12/28/2026 5:30:00 AM,Freestyle,,10,1,0,False,,#0ae8ea
 12/28/2026 12:00:00 AM,12/28/2026 5:30:00 AM,12/28/2026 6:00:00 AM,Freestyle,,10,1,0,False,,#0ae8ea
