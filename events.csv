@@ -11,6 +11,7 @@ start_date,start,end,desc,description,event_type_id,resource_id,resource_area_id
 12/23/2026 12:00:00 AM,12/23/2026 9:15:00 AM,12/23/2026 9:30:00 AM,ICE CUT,,b,1,0,False,,#d1c9c9
 12/23/2026 12:00:00 AM,12/23/2026 9:30:00 AM,12/23/2026 10:00:00 AM,Freestyle,,10,1,0,False,,#0ae8ea
 12/23/2026 12:00:00 AM,12/23/2026 10:00:00 AM,12/23/2026 10:30:00 AM,Freestyle,,10,1,0,False,,#0ae8ea
+12/23/2026 12:00:00 AM,12/23/2026 10:30:00 AM,12/23/2026 10:40:00 AM,ICE CUT,,b,1,0,False,,#d1c9c9
 12/23/2026 12:00:00 AM,12/23/2026 10:40:00 AM,12/23/2026 11:40:00 AM,Drop-In Goalie,,7,1,2,False,,#59f005
 12/23/2026 12:00:00 AM,12/23/2026 10:40:00 AM,12/23/2026 11:40:00 AM,Drop-In Player,,7,1,1,True,,#59f005
 12/23/2026 12:00:00 AM,12/23/2026 11:40:00 AM,12/23/2026 11:50:00 AM,Takedown - Drop-In Goali,,b,1,2,False,,#d1c9c9
@@ -20,6 +21,7 @@ start_date,start,end,desc,description,event_type_id,resource_id,resource_area_id
 12/23/2026 12:00:00 AM,12/23/2026 12:50:00 PM,12/23/2026 1:00:00 PM,Takedown - Stick & Puck ,,b,1,1,False,,#d1c9c9
 12/23/2026 12:00:00 AM,12/23/2026 12:50:00 PM,12/23/2026 1:00:00 PM,Takedown - Stick & Puck ,,b,1,2,True,,#d1c9c9
 12/23/2026 12:00:00 AM,12/23/2026 1:00:00 PM,12/23/2026 10:00:00 PM,Public Skating (ice cut ,,11,1,0,False,,#f0f509
+12/24/2026 12:00:00 AM,12/24/2026 8:00:00 AM,12/24/2026 9:00:00 AM,Private Ice - Tammy Jano,,b,1,0,False,,#d1c9c9
 12/24/2026 12:00:00 AM,12/24/2026 9:00:00 AM,12/24/2026 9:30:00 AM,Freestyle,,10,1,0,False,,#0ae8ea
 12/24/2026 12:00:00 AM,12/24/2026 9:30:00 AM,12/24/2026 10:00:00 AM,Freestyle,,10,1,0,False,,#0ae8ea
 12/24/2026 12:00:00 AM,12/24/2026 10:00:00 AM,12/24/2026 10:30:00 AM,Freestyle,,10,1,0,False,,#0ae8ea
@@ -28,9 +30,11 @@ start_date,start,end,desc,description,event_type_id,resource_id,resource_area_id
 12/24/2026 12:00:00 AM,12/24/2026 12:50:00 PM,12/24/2026 1:00:00 PM,Takedown - Private Ice -,,b,1,0,False,,#d1c9c9
 12/24/2026 12:00:00 AM,12/24/2026 1:00:00 PM,12/24/2026 4:00:00 PM,Public Skating (ice cut ,,11,1,0,False,,#f0f509
 12/24/2026 12:00:00 AM,12/24/2026 5:00:00 PM,12/24/2026 7:00:00 PM,Party Room A/B/C (8U Dev,,13,3,0,False,,#fb42d3
-12/26/2026 12:00:00 AM,12/26/2026 5:00:00 AM,12/26/2026 5:30:00 AM,Freestyle,,10,1,0,False,,#0ae8ea
-12/26/2026 12:00:00 AM,12/26/2026 5:30:00 AM,12/26/2026 6:00:00 AM,Freestyle,,10,1,0,False,,#0ae8ea
-12/26/2026 12:00:00 AM,12/26/2026 6:00:00 AM,12/26/2026 6:30:00 AM,Freestyle,,10,1,0,False,,#0ae8ea
+12/26/2026 12:00:00 AM,12/26/2026 8:10:00 AM,12/26/2026 8:40:00 AM,Freestyle,,10,1,0,False,,#0ae8ea
+12/26/2026 12:00:00 AM,12/26/2026 8:40:00 AM,12/26/2026 9:10:00 AM,Freestyle,,10,1,0,False,,#0ae8ea
+12/26/2026 12:00:00 AM,12/26/2026 9:10:00 AM,12/26/2026 9:40:00 AM,Freestyle,,10,1,0,False,,#0ae8ea
+12/26/2026 12:00:00 AM,12/26/2026 9:40:00 AM,12/26/2026 10:40:00 AM,Junior Blades,,12,1,0,False,,#e8be55
+12/26/2026 12:00:00 AM,12/26/2026 10:40:00 AM,12/26/2026 10:50:00 AM,ICE CUT,,b,1,0,False,,#d1c9c9
 12/26/2026 12:00:00 AM,12/26/2026 10:50:00 AM,12/26/2026 12:50:00 PM,Private Ice - Hockey,,8,1,0,False,,#6e8bf7
 12/26/2026 12:00:00 AM,12/26/2026 12:50:00 PM,12/26/2026 1:00:00 PM,Takedown - Private Ice -,,b,1,0,False,,#d1c9c9
 12/26/2026 12:00:00 AM,12/26/2026 1:00:00 PM,12/26/2026 10:00:00 PM,Public Skating (ice cut ,,11,1,0,False,,#f0f509
