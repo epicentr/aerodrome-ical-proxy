@@ -1,13 +1,4 @@
 start_date,start,end,desc,description,event_type_id,resource_id,resource_area_id,isDupeStartTime,best_description,et_color
-12/24/2026 12:00:00 AM,12/24/2026 8:00:00 AM,12/24/2026 9:00:00 AM,Private Ice - Tammy Jano,,b,1,0,False,,#d1c9c9
-12/24/2026 12:00:00 AM,12/24/2026 9:00:00 AM,12/24/2026 9:30:00 AM,Freestyle,,10,1,0,False,,#0ae8ea
-12/24/2026 12:00:00 AM,12/24/2026 9:30:00 AM,12/24/2026 10:00:00 AM,Freestyle,,10,1,0,False,,#0ae8ea
-12/24/2026 12:00:00 AM,12/24/2026 10:00:00 AM,12/24/2026 10:30:00 AM,Freestyle,,10,1,0,False,,#0ae8ea
-12/24/2026 12:00:00 AM,12/24/2026 10:30:00 AM,12/24/2026 10:50:00 AM,ICE CUT,,b,1,0,False,,#d1c9c9
-12/24/2026 12:00:00 AM,12/24/2026 10:50:00 AM,12/24/2026 12:50:00 PM,Private Ice - Hockey,,8,1,0,False,,#6e8bf7
-12/24/2026 12:00:00 AM,12/24/2026 12:50:00 PM,12/24/2026 1:00:00 PM,Takedown - Private Ice -,,b,1,0,False,,#d1c9c9
-12/24/2026 12:00:00 AM,12/24/2026 1:00:00 PM,12/24/2026 4:00:00 PM,Public Skating (ice cut ,,11,1,0,False,,#f0f509
-12/24/2026 12:00:00 AM,12/24/2026 5:00:00 PM,12/24/2026 7:00:00 PM,Party Room A/B/C (8U Dev,,13,3,0,False,,#fb42d3
 12/26/2026 12:00:00 AM,12/26/2026 8:10:00 AM,12/26/2026 8:40:00 AM,Freestyle,,10,1,0,False,,#0ae8ea
 12/26/2026 12:00:00 AM,12/26/2026 8:40:00 AM,12/26/2026 9:10:00 AM,Freestyle,,10,1,0,False,,#0ae8ea
 12/26/2026 12:00:00 AM,12/26/2026 9:10:00 AM,12/26/2026 9:40:00 AM,Freestyle,,10,1,0,False,,#0ae8ea
@@ -237,3 +228,29 @@ start_date,start,end,desc,description,event_type_id,resource_id,resource_area_id
 1/7/2027 12:00:00 AM,1/7/2027 9:00:00 PM,1/7/2027 9:10:00 PM,Takedown - ISHL / In-Hou,,b,1,0,False,,#d1c9c9
 1/7/2027 12:00:00 AM,1/7/2027 9:10:00 PM,1/7/2027 10:10:00 PM,ISHL Practice,,8,1,0,False,,#6e8bf7
 1/7/2027 12:00:00 AM,1/7/2027 10:10:00 PM,1/7/2027 10:20:00 PM,Takedown - ISHL Practice,,b,1,0,False,,#d1c9c9
+1/8/2027 12:00:00 AM,1/8/2027 5:00:00 AM,1/8/2027 5:30:00 AM,Freestyle,,10,1,0,False,,#0ae8ea
+1/8/2027 12:00:00 AM,1/8/2027 5:30:00 AM,1/8/2027 6:00:00 AM,Freestyle,,10,1,0,False,,#0ae8ea
+1/8/2027 12:00:00 AM,1/8/2027 6:00:00 AM,1/8/2027 6:30:00 AM,Freestyle,,10,1,0,False,,#0ae8ea
+1/8/2027 12:00:00 AM,1/8/2027 6:30:00 AM,1/8/2027 7:00:00 AM,Freestyle,,10,1,0,False,,#0ae8ea
+1/8/2027 12:00:00 AM,1/8/2027 7:00:00 AM,1/8/2027 7:15:00 AM,ICE CUT,,b,1,0,False,,#d1c9c9
+1/8/2027 12:00:00 AM,1/8/2027 7:15:00 AM,1/8/2027 7:45:00 AM,Freestyle,,10,1,0,False,,#0ae8ea
+1/8/2027 12:00:00 AM,1/8/2027 7:45:00 AM,1/8/2027 8:15:00 AM,Freestyle,,10,1,0,False,,#0ae8ea
+1/8/2027 12:00:00 AM,1/8/2027 8:15:00 AM,1/8/2027 8:45:00 AM,Freestyle,,10,1,0,False,,#0ae8ea
+1/8/2027 12:00:00 AM,1/8/2027 8:45:00 AM,1/8/2027 9:15:00 AM,Freestyle,,10,1,0,False,,#0ae8ea
+1/8/2027 12:00:00 AM,1/8/2027 9:15:00 AM,1/8/2027 11:00:00 AM,ICE MAINTENANCE,,b,1,0,False,,#d1c9c9
+1/8/2027 12:00:00 AM,1/8/2027 11:00:00 AM,1/8/2027 12:45:00 PM,Public Skating,,11,1,0,False,,#f0f509
+1/8/2027 12:00:00 AM,1/8/2027 12:55:00 PM,1/8/2027 1:55:00 PM,For Sale,,999,1,0,False,$450.00 per hour - Click for info,#8c8888
+1/8/2027 12:00:00 AM,1/8/2027 1:00:00 PM,1/8/2027 2:00:00 PM,For Sale,,999,1,0,False,$450.00 per hour - Click for info,#8c8888
+1/8/2027 12:00:00 AM,1/8/2027 2:10:00 PM,1/8/2027 3:20:00 PM,Drop-in Goalie,,7,1,2,False,,#59f005
+1/8/2027 12:00:00 AM,1/8/2027 2:10:00 PM,1/8/2027 3:20:00 PM,Drop-In Player,,7,1,1,True,,#59f005
+1/8/2027 12:00:00 AM,1/8/2027 3:20:00 PM,1/8/2027 3:30:00 PM,Takedown - Drop-in Goali,,b,1,2,False,,#d1c9c9
+1/8/2027 12:00:00 AM,1/8/2027 3:20:00 PM,1/8/2027 3:30:00 PM,Takedown - Drop-In Playe,,b,1,1,True,,#d1c9c9
+1/8/2027 12:00:00 AM,1/8/2027 3:30:00 PM,1/8/2027 4:00:00 PM,Freestyle,,10,1,0,False,,#0ae8ea
+1/8/2027 12:00:00 AM,1/8/2027 4:00:00 PM,1/8/2027 4:30:00 PM,Freestyle,,10,1,0,False,,#0ae8ea
+1/8/2027 12:00:00 AM,1/8/2027 4:30:00 PM,1/8/2027 5:30:00 PM,Junior Blades Practice s,,12,1,0,False,,#e8be55
+1/8/2027 12:00:00 AM,1/8/2027 5:30:00 PM,1/8/2027 5:40:00 PM,ICE CUT,,b,1,0,False,,#d1c9c9
+1/8/2027 12:00:00 AM,1/8/2027 5:40:00 PM,1/8/2027 6:55:00 PM,Game,,g,1,0,False,,#6e8bf7
+1/8/2027 12:00:00 AM,1/8/2027 7:05:00 PM,1/8/2027 8:35:00 PM,ISHL Game,,8,1,0,False,,#6e8bf7
+1/8/2027 12:00:00 AM,1/8/2027 8:35:00 PM,1/8/2027 8:45:00 PM,Takedown - ISHL Game,,b,1,0,False,,#d1c9c9
+1/8/2027 12:00:00 AM,1/8/2027 8:45:00 PM,1/8/2027 10:15:00 PM,Game,,g,1,0,False,Adult Winter Novice GOALIE vs Adult Winter Novice PLAYER,#6e8bf7
+1/8/2027 12:00:00 AM,1/8/2027 10:25:00 PM,1/8/2027 11:40:00 PM,Game,,g,1,0,False,Gang Green vs Hawks,#6e8bf7
